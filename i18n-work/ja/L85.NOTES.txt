@@ -1,0 +1,35 @@
+L85 堅忍と栄化 (Perseverance and Glorification) — 日本語版 NOTES
+
+【新しい用語】
+- perseverance → 堅忍 / glorification → 栄化 / perseverance of the saints → 聖徒の堅忍
+- license → 放縦 / make no test → 試金石 / record → 実績
+- texts of keeping / texts of warning → 守りの聖句／警告の聖句
+- his chain → 主の鎖
+- cross-shaped breadth → 十字架の形の拡がり
+- self-emptying is "taking" → 「取ること」
+- Patch 12 → パッチ12（直訳。第一冊に先例なし）
+- Reformed / Arminian / Wesleyan → 改革派／アルミニウス派／ウェスレー派
+- Original-language core vocabulary → 原語核心語彙集
+- down payment and seal → 保証と証印
+- shan shi shan zhong → 善く始め、善く終える
+- actionable requirements → 実行のための要求
+（新詞数：約15）
+
+【不確かな点】
+- ヘブル7:25：口語訳は語順が英文と異なる。英文の "seeing that" の強調は「ので」に太字。
+- ピリピ2:12-13：英文の "for" の太字は口語訳に無いため「神」に付けた。
+- ヨハネ10:28-29：口語訳は「者はない」「だれも」で、"no one" 二度の形と一致しない。
+- ヘブル3:13：口語訳の語順（「きょう」といううちに、日々、互に……）に合わせ太字の区切りを組み替えた。入れ子の「きょう」は『きょう』。
+- ルカ22:32：口語訳末尾の閉じかぎ括弧は引用の途中のため省いた。
+- ローマ8:30：口語訳の「更に栄光を与えて下さった」をそのまま使用。
+- Jude 24 は bv.py では "Jude 1:24" で取得。
+- Sea of Galilee → ガリラヤの海。
+- 「第○部」「第○項」は L69 NOTES に倣う。
+- レビュー表の bookkeeping / pipe（手段は管）は意訳。
+
+【節の不一致】
+- 上記ヘブル7:25、ヘブル3:13、ピリピ2:12-13、ヨハネ10:28-29 の語順・強調の差のみ。節番号のずれは無し。
+
+【ツール／指示書】
+- TERMS の "In"、"Jude 3"、"Let Jesus be King"、"To build God's system" の行は空か錯位のため不使用。
+- 指示書は parts を out/ja/parts_Lxx に置くとあるが、依頼どおり /tmp/work_L85 を使用し、終了時に削除。

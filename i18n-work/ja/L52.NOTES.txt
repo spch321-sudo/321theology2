@@ -1,0 +1,35 @@
+L52 日本語訳 NOTES（第二冊 L52「人がひとりでいるのは良くない」）
+
+■ 新しい重要語（第一冊・TERMSにないもの）
+1. Safeguarding / Protective Principle → 保護の原則（原文で二つの呼び名が混在。「保護の原則10／11」に統一）
+2. 無己の語り方（321の "no-self" language）→「無己」。「Cancelling need is not selflessness」の selflessness は 無私 とした
+3. 四段階の弟子の成熟度の尺度／第二段階 "Disciple — able to stand on his own" → 「弟子――自分の足で立てる」（説教では「弟子｜自分の足で立てる」）
+4. Chinese churches / Chinese diaspora → 華人教会・華人文化・華人社会・華人ディアスポラ
+5. self-protection → 自己防衛（self-denial → 自己否定）
+6. over-bearing / overstepping → 担いすぎ ／ 出すぎ（踏み込みすぎ）
+7. boundary / wall → 境界線 ／ 壁（"a boundary has a door; a wall does not" →「境界線には戸口があります。壁にはありません。」）
+8. baros / phortion → ラテン文字のまま残し、訳語は「押しつぶすような重み」「その人自身が負うべき荷」（口語訳はガラテヤ6:2・6:5とも「重荷」なので、区別は原語表記と説明文で保った）
+9. 321 Record of Corrections → 321修正記録（第154～156項）
+10. order of relationships（神→自分→人→物／仕事）→ 関係の順序（14-bは「物」、説教は原文が tasks なので「仕事」）
+11. Teaching reminder → 指導上の注意 ／ Procedural reminder → 手順の注意
+12. Institutional markings（item 18 見出し）→ 制度上の注記
+13. 三層の表のC段：Scripture does not state (not to be filled in) → C｜聖書が語っていないこと（補ってはならない）
+14. 説教見出しの番号は「一、二、…」、事例は「事例一、二、三」（第一冊L05と同じ）
+15. "Think deeper —" → 「もう少し深く考えたい方へ――」（第一冊L05と同じ）
+16. CUV Traditional（item 18 引用の信頼度）→ 口語訳
+
+■ 不確かな点
+- 創世記2:18 は口語訳の冒頭「また」を残して逐字引用（v.text、暗唱聖句）。
+- 箴言18:1 は口語訳「人と交わりをしない者は口実を捜し、すべてのよい考えに激しく反対する」。英語(WEB)の "pursues his own desire / rages against" と意味が少し違う。説教の深掘り欄の「defies…」の説明は、口語訳の「激しく反対する」に沿って書き直した（内容の趣旨は同じ）。
+- ヘブル10:24-25 は英語版が前半のみ引用しているが、一文として切れないので口語訳の24-25節を丸ごと入れた（item 3）。
+- マルコ3:14 は口語訳が15節に続く文のため「……つかわし、……」で省略表示。
+- コリント第一12:21 の引用は、外側が「」になる場合は内側を『』に変えた（逐字は同じ）。
+- cardData.diagram の最終行は原文が64字で途中切れ（"…before the f"）。日本語は lines[0] と同じ完全な一文にした。
+- item 14-b 修正1 の見出し：英語は <a> が <strong> より後ろの順序のため、日本語で自然に書くとタグ順が合わず、「<strong>置かれた位置</strong>が語るもの――<a>創世記 2:18</a>は、…」と語順を組み替えた。
+- 「Think deeper」欄・説教の「私」の語りは、第一冊に合わせて です・ます 調。
+- 説教の「Brothers and sisters,」は 兄弟姉妹の皆さん、で統一。
+
+■ 経文対応で注意した点
+- 英語の「seven times good」は口語訳の「良しとされた」を踏まえ「良し」と表記（引用符つきの逐字ではなく語の指示）。
+- 創世記3:7・8・12・18、箴言27:17、詩的な節は、継続行（番号0）まで含めて全文を引用。
+- 版本の節ずれによる代替節はなし。

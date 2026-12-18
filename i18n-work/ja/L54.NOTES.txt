@@ -1,0 +1,35 @@
+L54 日本語訳 NOTES
+
+【新詞・この課で決めた訳語】
+- 簒奪（usurpation）／不信（unbelief）／違反（transgression）／的外れ（falling short）
+- 責任転嫁（blame-shifting）、自己防衛（self-protection）、傷つき（Woundedness）
+- 原福音（protoevangelium）、総括（recapitulation）、先行的恵み（prevenient grace）
+- 「Four faces」＝四つの顔（有己の四つの顔）。sermon の "four-type diagnosis" は「四つの型の診断」。
+- 「Correction N」＝第N の修正（TERMS の「修正」に統一。第一冊 L39 の「訂正」は使わず）
+- 「Record of Corrections No.160–162」＝「321修正記録」項目160〜162
+- 「Tier-B」＝B級、「Protective Principle 11」＝保護原則11、「master guidelines」＝総則
+- 「God of the gaps」＝隙間の神
+- 「Chinese context」＝華人の文脈（第一冊に合わせる）
+- 「face culture」＝面子の文化、「No one is a sage…」（人非聖賢）＝「聖人でもなければ、だれが過ちなくいられようか」
+- 「人之初、性本善」（三字経）＝「人の初め、性は本来善なり」。sermon の "fundamentally" は「本来」。
+
+【不確実・要確認】
+1. 聖書引用は口語訳。口語訳には英語 WEB と対応しない箇所があり、次のように調整した：
+   - Jas 1:14 "his own lust"：口語訳は「それぞれ、欲に引かれ」で "own" に当たる語がない。強調位置は「それぞれ」に置いた。
+   - Gen 3:15：口語訳 3:15 は詩形で、引用は「彼はおまえのかしらを砕き」。
+   - Gen 3:10 の "afraid … hid" は「恐れて身を隠した」（強調タグは2つに分けたまま維持）。
+   - Isa 53:6 に原語注（タアー、H8582）を挿入したため、引用が途中で分断されている（英文の構造に合わせた）。
+   - Ps 51:4 "Against you, you only" は「あなたにむかい、ただあなたに」。
+2. 英文「聖書の引用すべて（Chinese Union Version, Traditional; WEB in English）」は、日本語版では「（日本語版は口語訳）」とした（セクション28）。
+3. cardData.diagram の最後の行は、英語原文が途中で切れている（"believin"）が、日本語は完結した一文にした。
+4. sermon の「1.2 million」は通貨が不明のため「120万」とだけ訳した。
+5. 英文 "God plays favorites" は「神は人を偏って扱う」と訳した。
+6. "Strong's" は「ストロング」、"Three Character Classic" は『三字経』。
+7. 第一冊の小グループ見出しは「三つの変革」だが、TERMS 表に従い「変容」を使用（第一の変容など）。TERMS にない [Think]/[Hear] 等のラベルは TERMS の訳に合わせた。
+8. 「【生活】」「【実行】」は TERMS 準拠（第一冊 L05 は【いのち】【行動】）。
+9. 見出し 22-a／19／20／21 等、TERMS に完全一致がないものは近い語で訳した（19: たとえ話と物語、21: 今週の実践（今週できること））。
+
+【ツール／簡報の問題】
+- bv.py は詩篇を "Psalm" ではなく "Psalms" と書かないと KeyError になる。
+- bv.py は詩形の続き行（番号0）を落とすため、Genesis 3:15 などが「わたしは恨みをおく、」だけになる。続き行を結合する自前スクリプトで照合した。
+- /tmp/claude-0 の共用ファイルが他の作業と衝突して上書きされた（chunks 内容が別課になった）。自分の parts フォルダ内に保存し直して対応。

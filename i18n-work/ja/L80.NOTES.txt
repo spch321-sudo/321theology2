@@ -1,0 +1,53 @@
+L80 日本語訳 NOTES（口語訳＝bv.py ja ／ 英文は WEB）
+
+【新しく定めた重要語・訳語（第二冊 L80）】 ※ここでは数えて 20
+1. turn / turning（方向転換の意味で）＝ 方向転換（動詞は「向きを変える」「向き直る」）。「U-turn」＝Uターン。
+   中心句 "Repentance is turning from; faith is turning to — one and the same turn."
+   ＝「悔い改めは離れる方向転換、信仰は向かう方向転換――それはひとつの同じ方向転換です。」
+2. "Get right first, then come" ＝「まず整えてから来る」（Do not have to arrive first＝「先にたどり着かなくていい」）
+3. "still far off" ＝「まだ遠く離れていたのに」（口語訳ルカ15:20の句）
+4. the effectiveness of faith lies in its object ＝「信仰が有効なのは、その強さによるのではなく、その対象による」
+5. godly sorrow / sorrow of the world ＝ 口語訳どおり「神のみこころに添うた悲しみ／この世の悲しみ」
+6. etymology does not determine usage ＝「語源が用法を決めるわけではない」
+7. argument discipline（14th application）＝「論証の規律（第十四の適用）」　※第一冊に確定訳が見つからず新訳
+8. Protective Principle(s) 8/10/11 ＝ 保護原則8／10／11（第一冊 L01 ほかの「保護原則」に合わせた）
+9. Record of Corrections ＝『321修正記録』第238〜240項（第一冊の第109〜111項の形に合わせた）
+10. Institutional markings（item 18 見出し）＝「制度上の表示」／ Institutional reminder ＝「制度上の注意」　※新訳・要確認
+11. three dimensions of faith: knowing / assenting / trusting ＝ 知ること／同意すること／信頼すること
+12. inductive summary, tier B ＝ 帰納的な要約・B段階 ／ 「B段階の要約」
+13. metanoia / metanoeō / shuv / pistis / pisteuō / hypostasis / lypē ＝ メタノイア／メタノエオー／シューブ／ピスティス／ピステウオー／ヒュポスタシス／リュペー（本文は ギリシャ文字・ヘブライ文字は原文のまま）
+14. Strong's numbers ＝ ストロング番号 ／ OpenScriptures Strong's lexicon ＝「OpenScripturesのストロング辞書」
+15. family altar ＝「家の神棚」（第一冊 L05 に合わせた）　／　face（面子）＝面子　／　sincerity ＝ 誠意
+16. "Sincerity is what counts" ＝「誠意があればいい」
+17. 悔い改め（表記）：本文は「悔い改め」、口語訳の引用内は口語訳どおり「悔改め」「悔い改めて」が混在（逐字のため）
+18. "dongxi（東西）" ＝「東西（dongxi）」（中国語の例のため原語を残した）
+19. 見出し類（TERMS 表に従う）：第一／第二／第三の変容、【見る】【聞く】【考える】【語る】【行う】、結び（5分）、課のタイトル など
+20. 小見出し：[Reflect / Act]＝【内省・実行】、"Think deeper"＝「もう少し深く考えたい方へ――」（第一冊 ref に合わせた）
+
+【経文（口語訳）まわりの不確実・対応メモ】
+- マルコ9:24：WEB の "cried out with tears"（sermon）の「涙とともに」は口語訳に無いため、口語訳をそのまま引用（涙の語は出ない）。
+- マルコ9:23：WEB "If you can believe" に当たる口語訳は「もしできれば、と言うのか」。口語訳どおり引用。
+- ルカ15:20：WEB "kissed him again and again" ＝ 口語訳「接吻した」（「何度も」は出ない）。引用が "fell on his neck" で止まる箇所は「……その首をだいて……」と省略符。
+- ルカ15:18–19：sermon は「18節」に "no more worthy…" まで含めているが、口語訳では19節。sermon 内は「18-19節」と記した（節番号のみ変更）。
+- ルカ15:17「本心に立ちかえって」（WEB "came to himself"）は口語訳どおり。
+- 使徒20:21：WEB の "Jesus" 以降は口語訳「わたしたちの主イエスに対する信仰」（"Christ" の語は口語訳に無し）。
+- マタイ17:20：口語訳は節頭に「あなたがたの信仰が足りないからである」とあり、本課の趣旨と緊張する（引用は「からし種一粒ほどの信仰があるなら」の部分のみ）。bv.py の出力は末尾に「〔」が付く（節21の括弧の混入）ため、引用ではカット。
+- マタイ15:8：口語訳の節頭『 を外して引用。
+- 詩篇34:18：WEB の "Yahweh" ＝ 口語訳「主」。詩篇のみ bv.py 書名は "Psalms" を使用（指示どおり）。
+- 箴言24:16、哀歌3:23（口語訳は「あなたの真実は大きい」＝ "great is your faithfulness"）、ヤコブ2:17・2:19、ヨエル2:12、ヘブル11:1・1:3：節の対応に問題なし（ヘブル11:1の "assurance"＝口語訳「確信」）。
+- 入れ子の引用符：口語訳が「」の中にさらに「」を持つ箇所は、本文の入れ子規則に合わせ『』に置換（マルコ9:24、使徒11:18 の導入部分）。
+- 第一冊スタイルとの違い：英文の "Traditional Chinese Union Version"（引用の信頼度の表）は「口語訳」に置換。見出し "Key texts (WEB)" は「鍵となる聖句（口語訳）」。
+- 結びの "four words / three words: 'still far off'"（英語の語数）は日本語では語数を言えないため、「ひとこと」「ただ一句」と訳した。
+
+【TERMS 表・第一冊との食い違い（本課では次のとおり選んだ）】
+- TERMS 表の誤った行（無視）：In => ローマ人への手紙 4:10 ／ Let Jesus be King・To build God's system の訳が空 ／ 「⚠ Note for the leader」=>「•」 ／ Jude 3 => ユダの手紙 1:3 ／ 「8. Living Out 321」=>「八、」 など。
+- 「To build God's system」は第一冊 L37 の「神のものである枠組みを建てる」を使用。
+- 【行動】/【実行】/【実践】：TERMS は [Act]＝【実行】、第一冊 L37 は【実践】。TERMS を採用（【内省・実行】）。
+- 第N の「変容」：TERMS／L36–38 は「変容」、L39 は「変革」。TERMS の「変容」を採用。
+- ② Key texts：TERMS／L26–L39 は「鍵となる聖句」、ref L05 は「中心となる聖句」。TERMS を採用。
+- "follow Scripture, and do not follow us." は TERMS どおり「聖書に従ってください。私たちには従わないでください。」（core8 の英文は "follow Scripture, not us." のため「私たちに従ってはなりません」とした）。
+- 「Safeguarding/Protective Principle」：第一冊は「保護原則N」。「Correction Two」＝「修正二」。
+
+【その他】
+- 5つの引用照合：マルコ9:24／ルカ15:20／コリント第二7:10／ヤコブ5:16／詩篇34:18 を bv.py と逐字照合ずみ。加えて、出力中の「」引用すべてを自動で bv.py の節本文と部分一致照合し、聖句以外の自作引用以外に不一致なし。
+- cardData.diagram の最後の行は英文が途中で切れている（"…one and the sa"）ため、日本語も同じく途中で切った。

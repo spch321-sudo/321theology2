@@ -1,0 +1,54 @@
+L71 預言者――神の最後のことば（ja）翻訳メモ
+
+■ 新しく立てた訳語・表記（第一冊／TERMS に無かったもの）
+1. 三つの職務（three offices / munus triplex）＝預言者・祭司・王。「まとめの用語」（summary term）
+2. 最後のことば／最新のことば（the last word / the latest word）
+3. 「ことば」＝キリストとしての the Word（ヨハネ 1:1,14）。引用内は口語訳の「言」、地の文は「ことば」
+4. 使者の権威（authority of a messenger）／語る本人の権威（authority of the speaker）／ことばを生み出す権威（authority to originate words）
+5. 耳寄りな情報（hot tip）＝お告げ・確証を求める心の持ち方
+6. 「実現したからといって、神から出たものとは限りません」（coming to pass does not mean coming from God）。「当たったかどうか」（was it accurate）
+7. 試金石（test）、お告げを求める文化（oracle-seeking culture）、筊杯（擲筊）＝「筊杯（占いの木片）を投げる」
+8. 「新しい光」「新しい啓示」（new light / new revelation）
+9. 修正1／2／3（参照）と修正一／二／三（14-b の見出し）の使い分けは L59 に合わせた。保護原則8・9・11、第14部、第43課など
+10. 小グループ文：【観察】【理解】【内省】【実行】（TERMS の【観察】【理解】【内省】【実行】）。「問い一〜六」（弁証）
+11. 補助の暗唱聖句（Secondary memory verse）：L52 に合わせた（他課で揺れあり）
+12. 説教の四つの心：高ぶり・恐れ・恥・傷つき「の型」（L41 に合わせた）
+新語・新用法：約12項目
+
+■ 不確かな箇所
+- n=18 見出し "Institutional markings" ＝「体例の表示」（L59 と同じ仮訳。原文の意図が不明）。
+- n=7 の "Institutional reminder" ＝「体例の注意」（同上）。
+- "Chinese Union Version, Traditional" は「口語訳」に置換（L41 に倣う）。
+- Mark 6:15 の "a prophet, or like one of the prophets"：口語訳は「昔の預言者のような預言者だ」。
+- "casting divination blocks / moon blocks" ＝筊杯（日本語読者向けに「占いの木片」と注記）。"fortune sticks" ＝おみくじ。
+- 説教の "learning God"（321学神）は第一冊に合わせ「神を学ぶ」。
+- 説教の "need not be obeyed" は「従わなくてよい」、他所の "need not be listened to" は「耳を傾けなくてよい」と、英文どおり訳し分けた。
+- "selflessness / no-self" は、説教では「無私」（L41）、14-b・事例では「無己」（TERMS 方針）と使い分けた。
+- 事例・Think deeper の旧正月の供え物・孔子の「子曰く」・中元などの華人文脈は、置換せず原文どおり訳した。
+- 旧約・新約の「Yahweh」は口語訳の「主」。地の文の "Thus says Yahweh" も「主はこう言われる」に統一。
+
+■ 経文の対応（WEB と口語訳の差）
+- マタイ 5:22：WEB の "without a cause" は口語訳に無く、説教の引用では省いた。
+- マタイ 5:21-22 は口語訳の v21（『殺すな……』）＋v22 前半を、「……」で接続。
+- 申命記 13:1-3：WEB「if the sign or the wonder comes to pass」＝口語訳「そのしるしや奇跡が実現して」。強調（<strong>）は「実現して」に付けた。
+- 申命記 18:21-22 は口語訳 v22 の「その言葉が成就せず、またその事が起らない時は、それは主が語られた言葉ではなく」。
+- ヘブル 2:1：WEB「lest perhaps we drift away」＝口語訳「そうでないと、おし流されてしまう」。
+- ヘブル 1:2 の "his Son" の冠詞：口語訳には冠詞の区別が出ないが、英文の解説どおり原語の観察として訳した。
+- 出エジプト 7:1-2、エレミヤ 1:9：引用内の引用符は『』に変更（口語訳の「」と二重にならないよう）。ルカ 4:21、使徒 3:22 も同様。
+- 箴言 12:22：「偽りを言うくちびるは主に憎まれ」（前半のみ）。
+- ヨハネ 16:14：WEB "He will glorify me"＝「御霊はわたしに栄光を得させるであろう」。短縮形「わたしに栄光を得させる」も使用。
+- 1テサロニケ 5:19-21：WEB "hold firmly that which is good"＝口語訳「良いものを守り」。
+- ルカ 4:21：WEB "Today, this Scripture has been fulfilled"＝口語訳「この聖句は、あなたがたが耳にしたこの日に成就した」。
+- 聖書の節番号のずれ：なし。
+
+■ 検証
+- validate.py ja L71：PASS（錯誤 0、警告 0）。
+- 「」『』内の聖句引用を口語訳全文と自動照合：聖句の引用は逐字一致（不一致は牧会上の言い回し・標語・事例の台詞のみ）。
+- 無作為に5か所（ヘブル 1:1-2、申命記 13:1-3、マタイ 7:28-29、ヨハネ 16:14、コリント第一 14:29）を bv.py ja で再確認：一致。
+- 鍵となる聖句（n=3）の blockquote は、全文を節単位で口語訳と照合し、逐字一致。
+
+■ 工具・簡報の問題
+- TERMS_ja.txt に錯位行があった（"In"→ローマ 4:10、"Jude 3"→ユダ 1:3、"Let Jesus be King | ◎ direct" 等が空欄、"⚠ Note for the leader…"→「•」、"1. ★★★ Read" 等）。これらは使わず、第一冊／L59 の用法に従った。
+- "Mindset" と "Mind" が同じ「観念」、"Pride" 等は問題なし。
+- bv.py（詩文続行の修正後）は問題なし。書名は "Psalms" を使うとのことで、この課では詩篇の引用なし。
+- 簡報：full の n は文字列、"14-a"／"14-b" は課によって有無が異なる（この課は両方あり）。簡報に出ない「第14部」「第43課」等の参照は、他課の用例に合わせた。

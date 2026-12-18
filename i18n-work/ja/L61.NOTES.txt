@@ -1,0 +1,41 @@
+L61 日本語版 NOTES
+
+【新詞・新しい訳語（第一冊・第二冊既出分を除く）】11
+1. 有限性の痛み（pain of finitude）／説明のつかない苦しみ（unexplainable／inexplicable suffering）／罪の結果（consequences of sin）＝三種類の痛み。
+2. 魂の形成（soul-making）
+3. より大きな善（greater good）
+4. 終末論的な解決（eschatological resolution）
+5. 認められた神秘（acknowledged mystery）
+6. 有限神論（finite theism）
+7. 応報的な因果関係（punitive cause-and-effect）
+8. 隙間の神（god of the gaps）
+9. 悪は善の欠如（privation of good）
+10. 聖所に入る（enter the sanctuary＝詩73:17 の実践語）
+11. 共にいてくださる（神）／共にいること（presence）。「臨在」は使わず平易な語にした。
+※ 神義論・カルマ・前世の借り・面子系は第47課に準拠。「第二原因」は第46課、「引用の規則」「第28節」は第45課、「八つの段階」は第55課に準拠。
+※ 有己の四つの顔／四つの型：TERMS・第一冊どおり、見出し・表では「四つの顔」、講章の診断表の文脈では「四つの型」と使い分けた。
+
+【不確かな点】
+- Romans 8:39 の列挙にある "things to come"（en が 8:39 と表示）は、口語訳では 8:38「将来のもの」。data-ref は en のまま（羅8:39）で、本文は「将来のもの」と訳した。
+- John 9:3 後半の別読み（9:4 へ続く）：en の "but, that the works of God may be revealed, we must work while it is day" は聖書本文の引用ではなく解釈の言い換えなので、口語訳 9:3-4 に沿って自分で訳した（「ただし、神のみわざが現れるために、わたしたちは昼のうちに働かなければならない」）。
+- Psalm 73:16 "too painful for me" は口語訳「めんどうな仕事のように思われた」。語感が異なるが、逐字引用の規則を優先した。
+- Luke 13:2-3：en の短縮引用「worse sinners than all the others」は口語訳の全文「それらのガリラヤ人が…他のすべてのガリラヤ人以上に罪が深かった…」で引用。
+- Isaiah 等に当たる箇所はなし。Heb 4:15 は口語訳「思いやることのできないようなかたではない」。
+- 1 Peter 4:12 は口語訳の文が「……驚きあやしむことなく、」で終わる（読点終わり）。
+- Mark 15:34：口語訳には「それは『…』という意味である」の説明が含まれるため、叫びの部分「わが神、わが神、どうしてわたしをお見捨てになったのですか」のみ引用。
+- 見出し "Key texts (Union Version)" は「鍵となる聖句（口語訳）」。"Fixed closing (required in every lesson; not to be altered)" は「固定の結び（毎課必須。変更不可）」。
+- 講章の「Think deeper」：「さらに深く考える」（第59課に準拠）。"Mum" は「お母さん」、"Chinese New Year's Eve dinner" は「大みそかの食卓」。
+- 「華人」：Chinese people／Chinese context／Chinese church は第59課の用例どおり「華人」。ただし en が "in Chinese, 'there is a reason'…"（言語）の箇所は「中国語では」とした。
+- 経文中の入れ子の鉤括弧：口語訳の「」内にさらに「」がある場合、講章では外側の引用に合わせて『』に替えた（例：列王紀上19:4）。語句は逐字どおり。
+
+【経文が英文と一対一で対応しない箇所】
+- Deut 29:29：en は前半のみ引用の箇所と全文引用の箇所がある。口語訳は後半が「しかし表わされたことは長くわれわれとわれわれの子孫に属し、……」で en の "forever" と一対一ではないため「……」で省略。
+- Rev 21:4：口語訳は「人の目から涙を全くぬぐいとって下さる」（en の "from them…their eyes" とは異なる）。bv.py の出力末尾の「」。は除いて引用。
+- John 9:3：口語訳本文の末尾の閉じ括弧が欠けるため、引用時に「」を補った。
+- Ecc 8:17、Gen 50:20（「良きに変らせて」）、1 Kings 19:4（「れだまの木」）は口語訳の表記どおり。
+
+【ツール・簡報の問題】
+- tools/validate.py は PASS（錯誤0・警告0）。
+- bv.py は、節末の閉じ括弧「」を含まない／含むが一定しない（詩文行継続は修正済みで問題なし）。引用は自作の照合スクリプトで、全引用（鉤括弧内の434箇所）を口語訳全文と突き合わせて確認した。
+- TERMS_ja.txt には対応のずれた行（"In => ローマ人への手紙 4:10"、"Jude 3 => ユダの手紙 1:3"、"…| ◎ direct => (空)" など）が引き続き混入。使わなかった。
+- 簡報：「.NOTES の新詞数」「/tmp/work_L61」など作業場所の指示は明確で問題なし。

@@ -1,0 +1,29 @@
+L50 ja NOTES
+【新詞・新訳（TERMS／第一冊に無いもの）】
+1. complementarianism／egalitarianism → 相補主義／平等主義
+2. ezer／kenegdo → エゼル／ケネグド（エゼル・ケネグド＝「彼に対応し、彼と向かい合う助け手」）。他の原語もカタカナ（ネゲド、ザカル、ネケバ、ツェラ、マーシャル、ケファレー）
+3. Part 9／16／17 → 第9部／第16部「社会倫理」／第17部
+4. Record of Corrections → 『321修正記録』（第一冊に合わせる）
+5. Chinese churches／context → 華人教会／華人の文脈（第一冊に「華人教会」あり。第39課のみ「中国語圏」だが華人で統一）
+6. "A married daughter is spilled water" → 「嫁いだ娘（嫁に出した娘）は、こぼれた水」
+7. Systematic summary → 組織的なまとめ（TERMSは"Systematic arrangement"のみ）
+8. 見出し「Common errors and distortions」→ よくある誤りとゆがみ／「Apologetic questions」→ 弁証の問い
+9. 「Tier C」→ Cの等級。「Marking」列 → 表示
+10. 「Protective Principle N」→ 保護の原則N（第一冊どおり）
+11. 三つの変容（TERMSの「変容」を採用。第39課は「変革」だがTERMS優先）
+12. 「Strong's」→ ストロング番号／OpenScripturesのストロング・ヘブル語／ギリシヤ語辞典
+13. 「Chinese Union Version, Traditional」→「口語訳」に置換（引用の信頼度表）
+
+【不確かな点】
+- 強調タグの対応：創世記1:28（口語訳は「神は彼らを祝福して言われた」）。英語は "God blessed <strong>them</strong>. God said to <strong>them</strong>" と二つの strong だが、口語訳は「彼ら」が一回のみ。タグ数を合わせるため、二つ目の strong を「言われた」に付した（full[2], core8 ②）。full[5] の創1:28も同様。
+- 創世記2:18の英語「helper comparable to him」は口語訳「ふさわしい助け手」。説明部の「kenegdo＝彼に対応し、彼と向かい合う」は英語に忠実に訳した（口語訳本文とは別）。
+- Exodus 18:4 の英語は "the God of my father was my help"。口語訳の「わたしの父の神はわたしの助けであって」を引用。
+- 詩篇 33:20「He is our help and our shield」→口語訳「主はわれらの助け、われらの盾である」。
+- マルコ10:6-9 は口語訳の節区切り（7節が「…父母を離れ、」で終わる）に合わせ、「……」で省略。
+- ヨハネ4:27 は口語訳「イエスがひとりの女と話しておられるのを見て不思議に思った」を引用（英語は "marveled that he was speaking with a woman"）。
+- ローマ16:12 の「労苦した」は口語訳に合わせた（ユニアス＝ユニアス、フィベ、プリスカ、マリヤ）。
+- 創世記3:14-19 の引用三句は、「いばらとあざみとを生じ」「顔に汗してパンを食べ」「あなたは、ちりだから、ちりに帰る」（口語訳3:18-19）。
+- 「教会のためにご自身をささげられた」（英語 "gave himself up for the church" の引用符付き）は、口語訳エペソ5:25に合わせて「教会を愛してそのためにご自身をささげられた」とした。
+- 「Chinese New Year」は旧正月とした。
+
+【経文の対応】対応する節がなく近い節にした例は無し。bv.py は詩的行（節番号0）を落とすため、創2:23、創3:15-19、詩篇、申命記33章、箴言31章などは自作の補完抽出（連続行を結合）で逐字確認した。
