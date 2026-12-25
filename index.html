@@ -853,6 +853,7 @@ function vToday(){
       : `有 <b>${dl.length}</b> 句在等你。每一句大約十五秒。`}</p>
     <div class="btnrow"><button class="btn pri" onclick="startReview()">開始複習</button></div></div>`;
 
+  try { if (typeof mzHome === 'function') h += mzHome(); } catch(e){}
   const tv = m.memoryVerse;
   h += `<div class="card"><p class="eyebrow">今日金句</p>
     <p style="font-family:var(--serif);font-size:1.05em;line-height:1.75;margin:0">${esc(tv ? tv.text : (m.oneLineTruth||''))}</p>
@@ -941,6 +942,7 @@ const DEPTHS = [
   ['live4',  '小組本', '九十分鐘的帶領流程。組長用這一本。'],
   ['full',   '教師本', '完整教材，篇幅長。備課與講台預備用。'],
   ['sermon', '講章',   '完整教學講章逐字稿，含小組討論三個化題目。'],
+  ['mem',    '記憶',   '金句、三字訣、一幅畫面、闔上回想：讀完先別走，把這一課記在心裡。'],
 ];
 async function openLesson(id, depth){
   if (SPK.on) stopSpeak();
@@ -984,7 +986,7 @@ function renderLesson(L0){
   h += '<div class="depth">' + DEPTHS.map(d =>
     `<button class="${CUR.depth===d[0]?'on':''}" onclick="setDepth('${d[0]}')">${d[1]}</button>`).join('') + '</div>';
   h += `<p class="depthnote">${DEPTHS.find(d=>d[0]===CUR.depth)[2]}</p>`;
-  h += '<div class="dlrow" id="dlrow"></div>';
+  if (CUR.depth !== 'mem') h += '<div class="dlrow" id="dlrow"></div>';
 
   if (CUR.depth === 'live4'){
     h += `<button class="bigbtn" style="margin-bottom:16px" onclick="startLive('${L.id}')">
@@ -992,6 +994,8 @@ function renderLesson(L0){
       <small style="margin:8px 0 0">大字、計時、一題一頁、帶領提醒自動出現</small></button>`;
   }
 
+  if (CUR.depth === 'mem') h += (typeof mzTab === 'function' ? mzTab(L0) : '');
+  else {
   h += '<div class="body" id="lbody">';
   {
     const e0 = ENC.lessons[L.id] || {};
@@ -1016,11 +1020,13 @@ function renderLesson(L0){
     }
   }
   h += '</div>';
+  }
 
   // 固定結尾語（強制）
   if (L.parts.closing) h += `<div class="card" style="background:#F2EFE7;border-style:dashed">
     <p class="eyebrow">本課的限度 · 不得略過</p><div class="body">${lang()==='en' ? EN_CLOSING : L.parts.closing}</div></div>`;
 
+  if (CUR.depth !== 'mem' && typeof mzTeaser === 'function') { try { h += mzTeaser(L0); } catch(e){} }
   // 八大步驟
   h += `<hr class="sep"><div class="sect"><p class="eyebrow">八大步驟 · 學習引擎</p>
     <h2 class="big" style="text-align:center">${ring(L.id,1)}</h2>
@@ -4133,6 +4139,7 @@ async function recList(id){
     const d = new Date(+String(k).split('|')[1]);
     return `<div class="rec"><span class="rt">${d.getMonth()+1}/${d.getDate()}　${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}</span>
       <button class="btn" onclick="recPlay('${k}',this)">播放</button>
+      <button class="btn" onclick="mzRecChat('${k}')">💬 傳小家</button>
       <button class="btn" onclick="recDel('${k}')">刪除</button></div>`;
   }).join('');
 }
@@ -8357,7 +8364,9 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
 </script>
-<script src="cpar.js?v=g321theo2-v3.3.2-k3m-vp1023-co1-gp1103-au1103-xz1103-xzm1103-md1104-rf1105-cs1109-xj1205-st1205-xl1218-pn1220-bg1221h-sp1222-pn1222-xc1224"></script>
+<script src="cpar.js?v=g321theo2-v3.3.2-k3m-vp1023-co1-gp1103-au1103-xz1103-xzm1103-md1104-rf1105-cs1109-xj1205-st1205-xl1218-pn1220-bg1221h-sp1222-pn1222-xc1224-mem1224-ch1225-th1225"></script>
+<script src="chat321.js?v=ch1225"></script>
+<script src="mem321.js?v=mem1224-th1225"></script>
 <script src="bgm321.js?v=bg1221h-sp1222"></script>
 </body>
 </html>
